@@ -3,14 +3,13 @@
 void exibir_menu(void);
 int  ler_opcao(void);
 
-void menu_receitas(void);
-void menu_gastos(void);
-void menu_categorias(void);
-void menu_calendario(void);
-void menu_simuladores(void);
-void menu_dados(void);
-
-
+#include <stdio.h>
+#include "receitas.h"
+#include "gastos.h"
+#include "categorias.h"
+#include "calendario.h"
+#include "simuladores.h"
+#include "dados.h"
 
 int main(void) {
     int opcao;
