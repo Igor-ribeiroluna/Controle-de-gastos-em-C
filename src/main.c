@@ -66,15 +66,4 @@ int ler_opcao(){
     return opcao;
 }
 
-void menu_receitas(void){
-    printf("Receitas (em breve)\n"); }
-void menu_gastos(void){
-    printf("Gastos (em breve)\n"); }
-void menu_categorias(void){
-    printf("Categorias (em breve)\n"); }
-void menu_calendario(void){
-    printf("Calendário (em breve)\n"); }
-void menu_simuladores(void){
-    printf("Simuladores (em breve)\n"); }
-void menu_dados(void){ 
-    printf("Dados (em breve)\n"); }
+
