@@ -4,8 +4,8 @@ void exibir_menu(void);
 int  ler_opcao(void);
 
 #include <stdio.h>
-#include "receitas.h"
 #include "gastos.h"
+#include "receitas.h"
 #include "categorias.h"
 #include "calendario.h"
 #include "simuladores.h"
@@ -32,7 +32,7 @@ int main(void) {
                 menu_calendario();
                 break;
             case 5:
-                menu_simuladores();
+                menu_simuladores(); 
                 break;
             case 6:
                 menu_dados();

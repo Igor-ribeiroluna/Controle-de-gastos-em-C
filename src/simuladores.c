@@ -207,3 +207,28 @@ void menu_simulador_emprestimo(void) {
         printf("A Price paga R$ %.2f a menos de juros que o SAC.\n", juros_s - juros_p);
     }
 }
+
+void menu_simuladores(void) {
+    int opcao;
+
+    do {
+        printf("\n=== SIMULADORES ===\n");
+        printf("1 - Simulador de emprestimo \n2 - Simulador de juros \n");
+        printf("0 - Voltar\n");
+        printf("Escolha: ");
+        scanf("%d", &opcao);
+
+        switch (opcao) {
+            case 2:
+                menu_simulador_juros();
+                break;
+            case 1:
+                menu_simulador_emprestimo();
+                break;
+            case 0:
+                break;
+            default:
+                printf("Opcao invalida!\n");
+        }
+    } while (opcao != 0);
+}
